@@ -35,7 +35,7 @@ const Education = () => {
               </div>
               <div className="flex-1">
                 <h3 className="text-2xl font-bold text-foreground mb-2">
-                  Bachelor in Computer Science/IT
+                  Bachelor in Computer Application
                 </h3>
                 <p className="text-primary font-semibold mb-4">Ongoing</p>
 
@@ -50,9 +50,6 @@ const Education = () => {
                         </span>
                         <span className="px-3 py-1 bg-muted text-foreground text-sm font-medium rounded-full">
                           Front-End Development
-                        </span>
-                        <span className="px-3 py-1 bg-muted text-foreground text-sm font-medium rounded-full">
-                          Human-Computer Interaction
                         </span>
                       </div>
                     </div>

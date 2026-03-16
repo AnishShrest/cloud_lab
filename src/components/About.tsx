@@ -22,9 +22,9 @@ const About = () => {
 
           <div className="bg-card rounded-2xl shadow-soft-xl p-8 md:p-12">
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed mb-6">
-              Aspiring <span className="text-primary font-semibold">UI/UX Designer</span> and{' '}
+              Aspiring{' '}
               <span className="text-secondary font-semibold">Front-End Developer</span> with
-              hands-on experience in Figma, HTML, CSS, and JavaScript.
+              hands-on experience in HTML, CSS, and JavaScript.
             </p>
             <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
               Passionate about creating <span className="font-semibold">clean interfaces</span> and{' '}

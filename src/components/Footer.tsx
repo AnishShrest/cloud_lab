@@ -37,7 +37,7 @@ const Footer = () => {
           
           <div className="text-center">
             <p className="text-sm text-background/80">
-              © {currentYear} Anucha Tamang. All rights reserved.
+              © {currentYear} Anish Shrestha. All rights reserved.
             </p>
             <p className="text-xs text-background/60 mt-2">
               Designed & Built with passion

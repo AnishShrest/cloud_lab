@@ -29,7 +29,7 @@ const Hero = () => {
             transition={{ duration: 0.6 }}
           >
             <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-foreground mb-6">
-              Anucha Tamang
+              Anish Sama Shrestha
             </h1>
           </motion.div>
 
@@ -39,7 +39,7 @@ const Hero = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
           >
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent mb-6">
-              UI/UX Designer & Front-End Developer
+              Front-End Developer
             </h2>
           </motion.div>
 
@@ -49,7 +49,7 @@ const Hero = () => {
             transition={{ duration: 0.6, delay: 0.4 }}
           >
             <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto mb-10">
-              Passionate about creating clean, user-focused digital experiences with Figma, HTML, CSS,
+              Passionate about creating clean, user-focused digital experiences with HTML, CSS,
               and JavaScript.
             </p>
           </motion.div>

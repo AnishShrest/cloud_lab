@@ -26,7 +26,6 @@ const Navbar = () => {
     { label: 'Home', id: 'home' },
     { label: 'About', id: 'about' },
     { label: 'Skills', id: 'skills' },
-    { label: 'Projects', id: 'projects' },
     { label: 'Education', id: 'education' },
     { label: 'Contact', id: 'contact' },
   ];
@@ -43,7 +42,7 @@ const Navbar = () => {
             onClick={() => scrollToSection('home')}
             className="text-xl md:text-2xl font-bold text-foreground hover:text-primary transition-colors"
           >
-            AT
+            Logo
           </button>
 
           {/* Desktop Navigation */}
